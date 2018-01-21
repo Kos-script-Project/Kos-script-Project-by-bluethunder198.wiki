@@ -1,0 +1,7 @@
+Welcome to the Kos-script-Project-by-bluethunder198 wiki!
+
+Here you wil find the links to  rockets , and script i do use.
+Please if you have a script remake that works good.
+Load it up, that the use off the script group i made..
+
+
