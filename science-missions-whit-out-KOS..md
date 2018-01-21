@@ -18,11 +18,12 @@ All fights are whit SaS, and RCS on.
 Here are the crafts.
 save them in Kerbal Space Program\saves\"name your savegame"\Ships\VAB.
 
-[sciencecraft-mis 1](https://github.com/Kos-script-Project/Kos-script-Project-by-bluethunder198/blob/master/sciencecraft-mis%201.craft)
+[mission 1](https://github.com/Kos-script-Project/Kos-script-Project-by-bluethunder198/blob/master/sciencecraft-mis%201.craft)
 
 [mision 2](https://github.com/Kos-script-Project/Kos-script-Project-by-bluethunder198/blob/master/sciencecraft-mis%202.craft)
 
+[mission 3](https://github.com/Kos-script-Project/Kos-script-Project-by-bluethunder198/blob/master/sciencecraft-mis%203.craft)
 
-
+[mission 4](https://github.com/Kos-script-Project/Kos-script-Project-by-bluethunder198/blob/master/sciencecraft-mis%204.craft)
 
 
