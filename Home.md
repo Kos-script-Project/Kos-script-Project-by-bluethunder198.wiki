@@ -10,5 +10,7 @@ Here you have the mods i use ingame.
 
 [automatic sampler.](https://github.com/Kos-script-Project/Kos-script-Project-by-bluethunder198/blob/master/AutomatedScienceSampler.zip)
 
+Add the mods just in the gamedata folder.
+And start the game.
 
 
